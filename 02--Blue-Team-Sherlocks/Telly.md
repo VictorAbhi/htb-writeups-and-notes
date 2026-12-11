@@ -22,8 +22,8 @@ A Data Loss Prevention (DLP) alert flagged potential data exfiltration originati
   tcp.stream eq 0
   http || ftp || dns
   ```
-[!image1](/images/telly/3.png)
-[!image2](/images/telly/2.png)
+![image1](/images/telly/3.png)
+![!image2](/images/telly/2.png)
 * **Initial Access Identification:** Following the initial Telnet TCP stream revealed environment variable abuse (`NEW_ENVIRON` / `USER=-f root`) characteristic of **CVE-2026-24061**, granting the attacker an unauthenticated remote `root` shell on `backup-secondary` at `2026-01-27 10:39:28 UTC`.
 
 ### Step 2: Post-Exploitation & Persistence Tracking
@@ -31,9 +31,9 @@ A Data Loss Prevention (DLP) alert flagged potential data exfiltration originati
   ```bash
   sudo useradd -m -s /bin/bash cleanupsvc; echo "cleanupsvc:YouKnowWhoiam69" | sudo chpasswd
   ```
-[!image3](/images/telly/4.png)
-[!image4](/images/telly/5.png)
-[!image5](/images/telly/6.png)
+![!image3](/images/telly/4.png)
+![!image4](/images/telly/5.png)
+![!image5](/images/telly/6.png)
 
 * **Persistence Mechanism:** Traced outbound HTTP/curl traffic where the attacker downloaded and scheduled a secondary persistence script to maintain C2 access.
 
@@ -44,7 +44,7 @@ A Data Loss Prevention (DLP) alert flagged potential data exfiltration originati
   sqlite3 exfiltrated_backup.db ".tables"
   sqlite3 exfiltrated_backup.db "SELECT * FROM <TABLE_NAME>;"
   ```
-  [!image6](/images/telly/7.png)
+  ![!image6](/images/telly/7.png)
 
 * **Impact:** Confirmed unauthorized exfiltration of sensitive backup records and credentials.
 
