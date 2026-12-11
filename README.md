@@ -34,8 +34,14 @@ htb-writeups-and-notes/
 
 | Machine / Lab | Category | Difficulty | Key Vulnerabilities & Takeaways |
 | :--- | :--- | :--- | :--- |
-| **[Editorial](./01--Application-security/Editorial.md)** | Python & APIs | Easy | API Enumeration, SSRF, Credential Exposure, Git History Analysis |
-| *More coming soon...* | — | — | — |
+| **[Editorial](./01--Application-security/Editorial.md)** | Python & APIs | Easy | API 
+Enumeration, SSRF, Credential Exposure, Git History Analysis |
+| **[GoodGames](./01--Red-Team/GoodGames.md)** | SQLi | SSTI  | Docker Container breakout |
+| **[headless](./01--Red-Team/headless.md)**  | Python Web App Enumeration | Blind XSS Session Hijacking | OS Command Injection |
+| **[Bucket](./01--Red-Team/Bucket.md)** | AWS S3 Misconfigurations | DynamoDB Enumeration | LocalStack Cloud Exploitation |
+| **[Telly ](./01--Blue-Team-Sherlocks/Telly.md)** | PCAP Analysis (Wireshark) | Telnet Exploitation (`CVE-2026-24061`) | Backdoor & Persistence Hunting |
+
+
 
 ---
 
