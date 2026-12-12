@@ -40,6 +40,7 @@ htb-writeups-and-notes/
 | **[Headless](./01--Red-Team/headless.md)** | Python & Web AppSec | Easy | Blind XSS Session Hijacking, OS Command Injection, `sudo` PATH Hijacking |
 | **[Bucket](./01--Red-Team/Bucket.md)** | AWS Cloud Security | Medium | AWS S3 Misconfigurations, DynamoDB Enumeration, LocalStack Exploitation |
 | **[Telly](./01--Blue-Team-Sherlocks/Telly.md)** | Blue Team / DFIR | Easy | PCAP Analysis (Wireshark), Telnet Exploitation (`CVE-2026-24061`), Persistence Hunting |
+| **[Telly](./01--Red-Team/devvortex.md)** | Joomla Unauthenticated Information Disclosure (`CVE-2023-23752`) | PHP Template RCE | Apport-CLI Privilege Escalation (`CVE-2023-1326`)
 
 
 
